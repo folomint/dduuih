@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Get Started</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h1>🚀 Get Started</h1>
+    <p>Enter Instagram Profile Link</p>
+    <input id="link" placeholder="https://instagram.com/username">
+    <a onclick="go()" class="btn">Next</a>
+  </div>
+<script>
+function go(){
+  if(document.getElementById('link').value===''){
+    alert('Paste profile link');
+    return;
+  }
+  localStorage.setItem('profile','demo_user');
+  window.location='process.html';
+}
+</script>
+</body>
+</html>
